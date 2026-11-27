@@ -1,0 +1,145 @@
+Algoritmo 	calculo_factorial
+
+	Definir n, res, i Como Entero
+	Definir seg Como Caracter
+	
+	seg = "S"
+	Mientras seg = "S" O seg = "s" Hacer
+		Escribir "Pon un numero entero positivo:"
+		Leer n
+		
+		res = 1
+		i = 1
+		Mientras i <= n Hacer
+			res = res * i
+			i = i + 1
+		FinMientras
+		
+		Escribir "El factorial de ", n, " es: ", res
+		Escribir "Calcular otro? (S/N):"
+		Leer seg
+	FinMientras
+FinAlgoritmo
+
+
+
+Algoritmo Ejercicio_2_MultiplosDeTres
+		Definir limite, contador, i Como Entero
+		Definir continuar Como Caracter
+		
+		continuar = "S"
+		Mientras continuar = "S" O continuar = "s" Hacer
+			Escribir "Ingrese el numero limite:"
+			Leer limite
+			
+			i = 1
+			contador = 0
+			Mientras i <= limite Hacer
+				Si i MOD 3 = 0 Entonces
+					Escribir i
+					contador = contador + 1
+				FinSi
+				i = i + 1
+			FinMientras
+			
+			Escribir "Total de multiplos de 3 encontrados: ", contador
+			Escribir "¿Desea evaluar otro limite? (S/N):"
+			Leer continuar
+		FinMientras
+FinAlgoritmo
+
+
+
+
+
+Algoritmo Ejercicio_3_TablasAnidadas
+	
+Definir tabla, mult, resultado Como Entero
+Definir continuar Como Caracter
+
+continuar = "S"
+Mientras continuar = "S" O continuar = "s" Hacer
+	tabla = 1
+	Mientras tabla <= 5 Hacer
+		Escribir "=== TABLA DEL ", tabla, " ==="
+		mult = 1
+		Mientras mult <= 10 Hacer
+			resultado = tabla * mult
+			Escribir tabla, " x ", mult, " = ", resultado
+			mult = mult + 1
+		FinMientras
+		Escribir ""
+		tabla = tabla + 1
+	FinMientras
+	
+	Escribir "¿Desea mostrar las tablas de multiplicar nuevamente? (S/N):"
+	Leer continuar
+FinMientras
+
+FinAlgoritmo
+
+
+
+
+
+Algoritmo Ejercicio_4_InterruptorSwitch
+	 
+		Definir n, i, interruptor Como Entero
+		Definir continuar Como Caracter
+		
+		continuar = "S"
+		Mientras continuar = "S" O continuar = "s" Hacer
+			Escribir "Ingrese la cantidad de veces que desea alternar el interruptor:"
+			Leer n
+			
+			i = 1
+			interruptor = 0
+			Mientras i <= n Hacer
+				Si interruptor = 0 Entonces
+					Escribir i, ". Estado: ENCENDIDO (HOLA)"
+					interruptor = 1
+				SiNo
+					Escribir i, ". Estado: APAGADO (ADIOS)"
+					interruptor = 0
+				FinSi
+				i = i + 1
+			FinMientras
+			
+			Escribir "¿Desea realizar otra secuencia del interruptor? (S/N):"
+			Leer continuar
+		FinMientras
+FinAlgoritmo
+
+
+
+Algoritmo Ejercicio_5_RelojDigital
+		Definir h, m, s Como Entero
+		Definir continuar Como Caracter
+		
+		continuar = "S"
+		Mientras continuar = "S" O continuar = "s" Hacer
+			h = 0
+			Mientras h < 1 Hacer
+				m = 0
+				Mientras m < 2 Hacer
+					s = 0
+					Mientras s < 60 Hacer
+						Escribir h, " : ", m, " : ", s
+						s = s + 1
+					FinMientras
+					m = m + 1
+				FinMientras
+				h = h + 1
+			FinMientras
+			
+			Escribir "¿Desea ejecutar el reloj digital nuevamente? (S/N):"
+			Leer continuar
+		FinMientras
+FinAlgoritmo
+
+
+
+
+
+
+
