@@ -1,0 +1,126 @@
+Algoritmo Ejercicio1_TablaMultiplicarLista
+		Definir tabla, num, i Como Entero
+		Dimension tabla[10]
+		Escribir "Número entero:"
+		Leer num
+		i <- 1
+		Mientras i <= 10 Hacer
+			tabla[i] <- num * i
+			i <- i + 1
+		FinMientras
+		i <- 1
+		Mientras i <= 10 Hacer
+			Escribir "[", i, "] ", num, " x ", i, " = ", tabla[i]
+			i <- i + 1
+		FinMientras
+FinAlgoritmo
+
+
+
+Algoritmo Ejercicio2_ListaNumerosPares
+	Definir pares, i, suma Como Entero
+	Dimension pares[15]
+	suma <- 0
+	i <- 1
+	Mientras i <= 15 Hacer
+		pares[i] <- i * 2
+		suma <- suma + pares[i]
+		i <- i + 1
+	FinMientras
+	i <- 1
+	Mientras i <= 15 Hacer
+		Escribir "[", i, "] = ", pares[i]
+		i <- i + 1
+	FinMientras
+	Escribir "Suma: ", suma
+FinAlgoritmo
+
+
+
+Algoritmo Ejercicio3_MediaMayoresMenores
+	 
+		Definir lista, i, mayores, menores Como Entero
+		Definir suma, media Como Real
+		Dimension lista[10]
+		suma <- 0
+		i <- 1
+		Mientras i <= 10 Hacer
+			Leer lista[i]
+			suma <- suma + lista[i]
+			i <- i + 1
+		FinMientras
+		media <- suma / 10
+		mayores <- 0
+		menores <- 0
+		i <- 1
+		Mientras i <= 10 Hacer
+			Si lista[i] > media Entonces
+				mayores <- mayores + 1
+			SiNo
+				Si lista[i] < media Entonces
+					menores <- menores + 1
+				FinSi
+			FinSi
+			i <- i + 1
+		FinMientras
+		Escribir "Media: ", media, " | Mayores: ", mayores, " | Menores: ", menores
+FinAlgoritmo
+
+
+
+Algoritmo Ejercicio4_MayorMenorPosicion
+	 
+		Definir numeros, i, mayorVal, menorVal, posMayor, posMenor Como Entero
+		Dimension numeros[10]
+		i <- 1
+		Mientras i <= 10 Hacer
+			Leer numeros[i]
+			i <- i + 1
+		FinMientras
+		mayorVal <- numeros[1]
+		menorVal <- numeros[1]
+		posMayor <- 1
+		posMenor <- 1
+		i <- 2
+		Mientras i <= 10 Hacer
+			Si numeros[i] > mayorVal Entonces
+				mayorVal <- numeros[i]
+				posMayor <- i
+			FinSi
+			Si numeros[i] < menorVal Entonces
+				menorVal <- numeros[i]
+				posMenor <- i
+			FinSi
+			i <- i + 1
+		FinMientras
+		Escribir "Mayor: ", mayorVal, " (pos ", posMayor, ") | Menor: ", menorVal, " (pos ", posMenor, ")"
+FinAlgoritmo
+
+
+
+
+
+
+Algoritmo Ejercicio5_InvertirLista
+		Definir listaOriginal, listaInvertida, i, j Como Entero
+		Dimension listaOriginal[10], listaInvertida[10]
+		i <- 1
+		Mientras i <= 10 Hacer
+			Leer listaOriginal[i]
+			i <- i + 1
+		FinMientras
+		i <- 1
+		j <- 10
+		Mientras i <= 10 Hacer
+			listaInvertida[j] <- listaOriginal[i]
+			i <- i + 1
+			j <- j - 1
+		FinMientras
+		i <- 1
+		Mientras i <= 10 Hacer
+			Escribir "Pos ", i, " -> Original: ", listaOriginal[i], " | Inversa: ", listaInvertida[i]
+			i <- i + 1
+		FinMientras
+FinAlgoritmo	
+
+
